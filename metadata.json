@@ -1,0 +1,6 @@
+{
+  "name": "Mamsad",
+  "description": "Поиск и каталог детских садов с фильтрацией по районам и рейтингу, а также личный кабинет пользователя.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
